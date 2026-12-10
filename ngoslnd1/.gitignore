@@ -29,7 +29,7 @@ Thumbs.db
 
 # Exclude SQL exports except the clean database schema
 *.sql
-!toumai.sql
+!toumai
 
 # Local configuration and credentials
 config.php
